@@ -692,6 +692,24 @@
       "chars": [
         ""
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/event.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/qa.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
     }
   ]
 }
