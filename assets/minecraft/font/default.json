@@ -710,6 +710,33 @@
       "chars": [
         ""
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "bendersmc/ranks/christmasfounder.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "bendersmc/ranks/canvas.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "bendersmc/ranks/santagold.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
     }
   ]
 }
