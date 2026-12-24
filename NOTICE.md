@@ -27,7 +27,7 @@ Each item is listed with its source, copyright holder, and license.
 
 ### 1. BendersMC Owner Skin
 
-**File:** `assets/minecraft/textures/entity/player/...` *(or relevant path)*
+**File:** `assets/minecraft/textures/item/totem_of_undying.json`
 **Source:** Minecraft player skin belonging to the owner of BendersMC,
 retrieved via Mojang's skin service.
 **Copyright:** Kai Anderson, original skin artwork.
