@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-readonly CURRENT_VERSION="1.5.0"
+readonly CURRENT_VERSION="1.5.1"
 readonly MIN_MC_VERSION="26.3"
 readonly MAX_MC_VERSION="26.4"
 readonly FILE_NAME="BendersMC_Tweaks-${CURRENT_VERSION}-${MIN_MC_VERSION}_${MAX_MC_VERSION}.zip"

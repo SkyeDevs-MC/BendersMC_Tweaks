@@ -308,6 +308,24 @@
     },
     {
       "type": "bitmap",
+      "file": "minecraft:font/pinkfounder.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/valfounder.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:font/valfounder.png",
       "height": 9,
       "ascent": 8,
@@ -322,6 +340,15 @@
       "ascent": 8,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/winterfounder.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
       ]
     },
     {
@@ -592,6 +619,15 @@
       "ascent": 8,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/scorched_founder.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
       ]
     },
     {
