@@ -6,4 +6,4 @@ The pack has many changes, including a retexture of the rank tags, changing the 
 The pack is open to suggestions from anyone and making your own version is highly encouraged!
 
 ## AI Disclaimer
-AI was used in very small parts of this project to automate tedious tasks. None of the textures were made by AI, all of them were made by me using Krita.S
+AI was used in very small parts of this project to automate tedious tasks. None of the textures were made by AI, all of them were made by me using Krita.
